@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arvo — modern everyday fashion essentials.">
+    <title>Arvo | Blog</title>
+    <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<div class="topbar">Free shipping on orders over <b>$100</b> · Use code <b>ARVO10</b> for 10% off</div>
+<header class="header">
+    <a class="logo" href="index.html" aria-label="ARVO home"><img src="logo.svg" alt="ARVO"></a>
+    <nav id="navbar" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="blog.html" class="active" aria-current="page">Blog</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        <a class="bag" href="cart.html">Cart <b id="cart-count">0</b></a>
+        <button id="close-menu" class="close" aria-label="Close menu">×</button>
+    </nav>
+    <button id="menu-toggle" class="hamb" aria-label="Open menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</header>
+<div id="overlay" class="overlay"></div>
+<main>
+<section class="page-hero"><h1>#readmore</h1><p>Read all case studies about our products!</p></section><section class="section"><div class="blog-list">
+    <article class="post reveal">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900" alt="Fashion collection" loading="lazy">
+        <div><div class="meta">Style guide · 13 Jan</div><h2>The Cotton-Jersey Zip-Up Hoodie</h2><p>Explore the pieces that make everyday dressing easy. Build a wardrobe around versatile layers, timeless colours and comfortable fits.</p><a class="more" href="shop.html">Continue reading →</a></div>
+    </article>
+    <article class="post reveal">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900" alt="Modern outfit styling" loading="lazy">
+        <div><div class="meta">Styling · 20 Feb</div><h2>How to Style a Modern Outfit</h2><p>A few thoughtful basics can create endless combinations. Discover simple ways to refresh your everyday style.</p><a class="more" href="shop.html">Continue reading →</a></div>
+    </article>
+    <article class="post reveal">
+        <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=900" alt="Fashion accessories" loading="lazy">
+        <div><div class="meta">Accessories · 08 Mar</div><h2>Must-Have Accessories</h2><p>Small details make a big difference. Find the finishing touches that bring your personal style together.</p><a class="more" href="shop.html">Continue reading →</a></div>
+    </article>
+</div></section>
+</main>
+<section class="newsletter reveal">
+    <div>
+        <h2>Get 10% off your first order</h2>
+        <p>Join the Arvo list for new drops, style notes and members-only offers.</p>
+    </div>
+    <form id="newsletter-form" novalidate>
+        <input id="nl-email" type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn accent">Subscribe</button>
+    </form>
+    <p class="msg" id="nl-msg" role="status"></p>
+</section>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="footer">
+    <div class="brandcol">
+        <a class="logo" href="index.html"><img src="logo-light.svg" alt="ARVO"></a>
+        <p>Modern everyday essentials, designed to be worn and loved on repeat.</p>
+        <p>562 Wellington Road, Street 32, San Francisco<br>+01 2222 365 · Mon–Sat, 10:00–18:00</p>
+    </div>
+    <div><h4>Shop</h4><a href="shop.html">All Products</a><a href="shop.html?cat=tshirt">T-Shirts</a><a href="shop.html?cat=shirt">Shirts</a></div>
+    <div><h4>Company</h4><a href="about.html">About Us</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+    <div><h4>Account</h4><a href="cart.html">View Cart</a><a href="shop.html">Continue Shopping</a></div>
+    <small>© 2026 Arvo E-commerce Demo · Front-end project</small>
+</footer>
+</body>
+</html>

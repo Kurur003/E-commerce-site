@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 72" width="230" height="72" role="img" aria-labelledby="t">
+  <title id="t">ARVO</title>
+  <g transform="translate(12 12)">
+    <!-- A: open peak with a horizon bar -->
+    <path d="M0 48 L18 0 H30 L48 48 H36 L24 16 L12 48 Z" fill="#ffffff"/>
+    <path d="M17.2 33 H30.8 L34 41.4 H14 Z" fill="#c4362c"/>
+    <!-- R -->
+    <path transform="translate(54 0)" fill="#ffffff" fill-rule="evenodd" d="M0 0 H26 A16 16 0 0 1 26 32 L43 48 H28 L14 32 H12 V48 H0 Z M12 11 H26 A5 5 0 0 1 26 21 H12 Z"/>
+    <!-- V -->
+    <path transform="translate(104 0)" fill="#ffffff" d="M0 0 H14 L24 30 L34 0 H48 L31 48 H17 Z"/>
+    <!-- O: ring with a rising sun -->
+    <g transform="translate(158 0)">
+      <path fill="#ffffff" fill-rule="evenodd" d="M0 24 A24 24 0 1 0 48 24 A24 24 0 1 0 0 24 Z M12 24 A12 12 0 1 0 36 24 A12 12 0 1 0 12 24 Z"/>
+      <path fill="#c4362c" d="M12 24 A12 12 0 0 0 36 24 Z"/>
+    </g>
+  </g>
+</svg>

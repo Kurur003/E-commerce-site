@@ -122,9 +122,6 @@ No package installation or build process is required for the basic front-end dem
 ## Author
 
 **Kurur003**
-
-GitHub Repository: [E-commerce-site](https://github.com/Kurur003/E-commerce-site)
-
 ---
 
 *ARVO — Everyday style, made simple.*
